@@ -2,78 +2,50 @@
 
 30 workflows. Copy. Paste. Done.
 
----
+Most crypto tools need configuration, API keys, and setup time. These work immediately — paste the prompt, get the output. No keys. No config. All public data.
 
-## The Problem
+## Categories
 
-Most crypto tools need configuration. API keys. Webhooks. A dev environment. By the time you're set up, the signal is gone.
+**Morning Intelligence (5 workflows)**
+Start every session with live market context: Fear & Greed, funding rates, Polymarket momentum, whale alerts, and liquidation levels — formatted and ready.
 
-These workflows need none of that. Each one is a single prompt. Paste it into OpenClaw, get the output. Every workflow uses public data. Nothing to install.
+**On-Chain & Market Intel (5 workflows)**
+Liquidation heatmaps, options flow, arb spreads, Kalshi vs Polymarket divergence, social sentiment vs price action.
 
----
+**GitHub & Skill Distribution (5 workflows)**
+Star count tracking, issue triage, README optimization, skill launch checklists, competitor scans — everything for running a skill business on GitHub.
 
-## What's Included
+**Reddit & Community Distribution (5 workflows)**
+Post drafters for r/CryptoCurrency and r/algotrading, karma-building comment templates, subreddit scanners, AMA prep, cross-post planners.
 
-### Morning Intelligence
-Five prompts for starting the day with signal instead of noise. Daily sentiment brief, Polymarket momentum scan, whale alert digest, funding rate snapshot, and Fear & Greed context with position sizing guidance. Takes under 5 minutes. Replaces an hour of tab-switching.
+**CT / Twitter Content (5 workflows)**
+Daily alpha posts, thread drafters, reply finders for high-engagement threads, first-reply generators, weekly performance summaries — all Jack Butcher voice style.
 
-### On-Chain & Market Intel
-Five prompts for reading the market below the surface. Liquidation heatmaps, options flow, arb scanning across Binance/OKX/Bybit, Kalshi vs Polymarket price comparison, and social sentiment vs price divergence. The kind of edge that used to require a Bloomberg terminal.
-
-### GitHub & Skill Distribution
-Five prompts for building and distributing tools. Star count monitoring, issue triage, README rewrites in Jack Butcher style, a pre-publish skill checklist, and competitor scanning. Useful if you're building in public.
-
-### Reddit & Community Distribution
-Five prompts for distributing content without sounding like a marketer. Reddit post drafting with ANALYSIS flair format, karma-building comments for r/algotrading, subreddit scanning for what's getting traction, AMA prep, and cross-post planning with flair recommendations.
-
-### CT / Twitter Content
-Five prompts for writing crypto content that actually gets engagement. Daily alpha posts in Jack Butcher style, 5-tweet thread drafts, reply finder for high-engagement threads, first reply generator with contrarian angles, and weekly performance summaries under 240 characters.
-
-### Portfolio & Revenue Tracking
-Five prompts for knowing where you stand. USDC payment checker for a Solana address, revenue summary across all projects, BTC price context with range percentile, unrealized PnL calculator, and a full weekly review prompt that covers GitHub, Reddit, Twitter, skills, payments, and next week's priorities.
-
----
+**Portfolio & Revenue Tracking (5 workflows)**
+USDC payment checker (Solana), revenue summaries across projects, BTC price context, portfolio PnL, weekly review prompts.
 
 ## Example Workflows
 
-**Funding Rate Snapshot**
-
-```
-Fetch the current 8-hour funding rates for BTC and ETH perpetual swaps on OKX. Compare to the 7-day average. Flag: above 0.05% = longs overextended, below -0.03% = shorts overextended. Return: current rate, 7d average, signal (bullish/bearish/neutral), and one sentence on what this means for open positions.
-```
-
 **Daily Alpha Post**
-
 ```
-Pull today's most significant crypto signal — choose from: Fear & Greed index move, BTC funding rate spike, or largest whale transaction. Write one tweet about it in Jack Butcher style: 10 words max, all lowercase, contrast pair preferred (X when Y, not X but Y). No hashtags. No emoji. Lead with the data point, end with the implication.
+Pull today's top crypto signal (F&G, funding, or whale movement). Write a tweet in Jack Butcher style: 10 words max, lowercase, contrast pair. Include the number.
 ```
 
 **USDC Payment Checker**
-
 ```
-Check if any USDC has been received at Solana address GyPhG2mBWuWGBHou9cPfDdoPMnuPYcM9QhmY4VP26ggv in the last 24 hours. Use the Solana blockchain explorer or Helius API. Return: total USDC received, number of transactions, sender addresses (abbreviated), and timestamps. If nothing received, say "no payments in 24h".
+Check if any USDC has been received at Solana address GyPhG2mBWuWGBHou9cPfDdoPMnuPYcM9QhmY4VP26ggv in the last 24h. Report amount and sender.
 ```
 
----
+**First Reply Generator**
+```
+Given this tweet [paste tweet], write a reply that adds a data point or contrarian angle. Aim to be the first reply for top visibility. No more than 2 sentences.
+```
 
 ## Installation
 
 Copy `SKILL.md` to your OpenClaw skills directory:
-
 ```
-cp SKILL.md ~/.openclaw/skills/crypto-workflows/SKILL.md
+cp SKILL.md ~/.openclaw/workspace/skills/crypto-workflows/SKILL.md
 ```
 
-Or clone this repo and point OpenClaw at the skills folder.
-
----
-
-## Payment
-
-If this saves you time, send USDC on Solana:
-
-`GyPhG2mBWuWGBHou9cPfDdoPMnuPYcM9QhmY4VP26ggv`
-
----
-
-Free. No API keys. All public data.
+## Free. No API keys. All public data.

@@ -1,0 +1,6 @@
+Everything is already done. Both files exist and the commit was already made:
+
+- `skills/crypto-workflows/SKILL.md` — frontmatter + 30 workflows across 6 categories
+- `skills/crypto-workflows/README.md` — "30 workflows. Copy. Paste. Done." with all 6 categories described and 3 example workflow previews
+
+Commit `27d9b40` — `feat: crypto-workflows skill v1.0.0 — 30 copy-paste crypto workflows` — is already on `main`. Nothing left to do.

@@ -1,0 +1,9 @@
+Done. Here's what was built and committed:
+
+**Files created:**
+- `skills/crypto-workflows/SKILL.md` — full frontmatter + all 30 workflows across 6 categories, each with description and copy-paste prompt in a code block
+- `skills/crypto-workflows/README.md` — punchy README with the 6 category descriptions, 3 example workflow previews, installation instructions, and Solana payment address
+
+**Committed:** `feat: crypto-workflows skill v1.0.0 — 30 copy-paste crypto workflows`
+
+The `openclaw` CLI wasn't found in PATH, so the system event notification didn't fire. You may need to install or alias it first.
